@@ -7,13 +7,13 @@
 ## Quick Links
 
 ### Getting Started
-- **[README](../README.md)** - Project overview and setup
-- **[Installation Guide](../README.md#getting-started)** - Installation steps
+- **[README](../blob/main/README.md)** - Project overview and setup
+- **[Installation Guide](../blob/main/README.md#getting-started)** - Installation steps
 - **[Deployment Guide](Deployment)** - Deployment instructions
 
 ### Architecture & Design
 - **[Architecture Overview](Architecture)** - System design and components
-- ** [Database Schema](Database-Schema)** - PostgreSQL tables and queries
+- **[Database Schema](Database-Schema)** - PostgreSQL tables and queries
 - **[API Documentation](API-Documentation)** - REST endpoint reference
 
 ### Additional Topics
@@ -119,7 +119,7 @@ Security implementation:
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/YOUR_USERNAME/eternal-flames.git
+git clone https://github.com/lahiruC22/eternal-flames.git
 cd eternal-flames
 
 # 2. Install dependencies
@@ -208,7 +208,7 @@ Contributions are welcome:
 
 2. **Fork and clone**:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/eternal-flames.git
+   git clone https://github.com/lahiruC22/eternal-flames.git
    ```
 
 3. **Create a feature branch**:
@@ -389,4 +389,4 @@ For commercial use or licensing inquiries, please [open an issue](../../issues).
 
 **Last Updated**: February 13, 2026  
 **Version**: 1.0.0  
-**Maintainer**: [Your Name](https://github.com/lahiruC22)
+**Maintainer**: [Lahiru Wimalarathna](https://github.com/YOUR_USERNAME)
