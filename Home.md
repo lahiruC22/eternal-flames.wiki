@@ -7,7 +7,7 @@
 ## Quick Links
 
 ### Getting Started
-- **[README](../eternal-flames/README.md)** - Project overview and setup
+- **[README](../../README.md)** - Project overview and setup
 - **[Installation Guide](../eternal-flames/README.md#getting-started)** - Installation steps
 - **[Deployment Guide](Deployment)** - Deployment instructions
 
